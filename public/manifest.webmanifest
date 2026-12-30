@@ -1,0 +1,29 @@
+{
+  "name": "مواقيت الصلاة — منبّه المواعيد والقبلة",
+  "short_name": "مواقيت الصلاة",
+  "description": "مواقيت الصلاة داخل الجهاز بدون إنترنت: تنبيهات المواعيد، اتجاه القبلة، الأذكار، والتقويم الهجري.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "orientation": "portrait",
+  "background_color": "#07120f",
+  "theme_color": "#07120f",
+  "dir": "rtl",
+  "lang": "ar",
+  "categories": ["lifestyle", "utilities", "education"],
+  "icons": [
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
